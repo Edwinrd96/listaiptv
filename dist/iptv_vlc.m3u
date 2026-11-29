@@ -399,6 +399,12 @@ https://cloudflare.streamgato.us:3148/live/agenda56tvlive.m3u8
 #EXTVLCOPT:http-reconnect=true
 https://live2.telemicro.com.do/live/digital15cast_1080p/playlist.m3u8
 
+#EXTINF:-1 tvg-id="vegatv.do" tvg-name="Vega TV" tvg-logo="https://vegateve.com/wp-content/uploads/2023/10/cropped-LOGO_VEGATEVEWEB-horizontal-160x43.png" group-title="📍 Locales RD",Vega TV
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://cloud6.livescast.com:3797/
+#EXTVLCOPT:http-reconnect=true
+https://cloud6.livescast.com:3797/live/vegatevelive.m3u8
+
 #EXTINF:-1 tvg-id="tvcanalsur.do" tvg-name="TV Canal Sur" tvg-logo="https://tvcanalsur.com.do/wp-content/uploads/2022/12/canalsur-logo-w.png" group-title="📍 Locales RD",TV Canal Sur
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://streamtvs.tvcanalsur.com.do/
