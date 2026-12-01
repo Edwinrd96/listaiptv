@@ -255,6 +255,12 @@ https://tv.wracanal10.com:3671/live/lunatvcanal53live.m3u8
 #EXTVLCOPT:http-reconnect=true
 https://ss5.domint.net:3184/mia_str/lamiatv/chunklist_w1631887095.m3u8
 
+#EXTINF:-1 tvg-id="ztv85.do" tvg-name="ZTV Canal 85" tvg-logo="https://i.imgur.com/7F4jQ13.png" group-title="🇩🇴 Dominicana",ZTV Canal 85
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://lb00zdigital.streamprolive.com/
+#EXTVLCOPT:http-reconnect=true
+https://lb00zdigital.streamprolive.com/mnt/hls/live.m3u8
+
 #EXTINF:-1 tvg-id="sensaciontv.do" tvg-name="Sensación TV Canal 76" tvg-logo="http://sensaciontvdigital.com/images/sensacion_tv_logo_2017_sm.png" group-title="🇩🇴 Dominicana",Sensación TV Canal 76
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://ss5.domint.net:3002/
@@ -554,12 +560,6 @@ https://5bf8041cb3fed.streamlock.net/PuertoTV/PuertoTV/playlist.m3u8
 #EXTVLCOPT:http-reconnect=true
 https://cdn9.streamgato.us:3602/live/fratatvlive.m3u8
 
-#EXTINF:-1 tvg-id="redsocialcodi.do" tvg-name="Red Social Codi" tvg-logo="https://redsocialcodi.com/wp-content/uploads/2019/09/codir-1.jpg" group-title="📍 Locales RD",Red Social Codi
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://video.misistemareseller.com/
-#EXTVLCOPT:http-reconnect=true
-https://video.misistemareseller.com/redsocial/redsocial/playlist.m3u8
-
 #EXTINF:-1 tvg-id="gitelevision.do" tvg-name="Gi Television" tvg-logo="https://pbs.twimg.com/profile_images/1166758516037705728/CH6P91Fv_400x400.png" group-title="📍 Locales RD",Gi Television
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36
 #EXTVLCOPT:http-reconnect=true
@@ -622,12 +622,6 @@ https://ss2.domint.net:3226/vttv_str/tropicotv/chunklist_w1832586441.m3u8
 #EXTVLCOPT:http-referrer=https://vdo2.streamgato.us:3562/
 #EXTVLCOPT:http-reconnect=true
 https://vdo2.streamgato.us:3562/live/dantvlive.m3u8
-
-#EXTINF:-1 tvg-id="seotv86.do" tvg-name="SEO TV Canal 86" tvg-logo="https://i.imgur.com/aTcJ5p3.png" group-title="📍 Locales RD",SEO TV Canal 86
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://seo.tv.bo/
-#EXTVLCOPT:http-reconnect=true
-https://seo.tv.bo/tv/SEO-TV-1.m3u8
 
 #EXTINF:-1 tvg-id="fv3tv55.do" tvg-name="FV3 TV Canal 55" tvg-logo="https://cdn.teleon.tv/logo/TV-Montana-Canal-10.jpg" group-title="📍 Locales RD",FV3 TV Canal 55
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36

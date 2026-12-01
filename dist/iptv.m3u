@@ -132,6 +132,9 @@ https://tv.wracanal10.com:3671/live/lunatvcanal53live.m3u8|User-Agent=Mozilla/5.
 #EXTINF:-1 tvg-id="lamiatv59.do" tvg-name="LA MIA TV Canal 59" tvg-logo="https://www.vivalivetv.com/public/files/shows/0/1/2217-294x165-FFFFFF.jpg" group-title="🇩🇴 Dominicana",LA MIA TV Canal 59
 https://ss5.domint.net:3184/mia_str/lamiatv/chunklist_w1631887095.m3u8|User-Agent=Mozilla/5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit/537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome/141.0.0.0%20Safari/537.36&Referer=https://ss5.domint.net:3184/&Origin=https://ss5.domint.net:3184
 
+#EXTINF:-1 tvg-id="ztv85.do" tvg-name="ZTV Canal 85" tvg-logo="https://i.imgur.com/7F4jQ13.png" group-title="🇩🇴 Dominicana",ZTV Canal 85
+https://lb00zdigital.streamprolive.com/mnt/hls/live.m3u8|User-Agent=Mozilla/5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit/537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome/141.0.0.0%20Safari/537.36&Referer=https://lb00zdigital.streamprolive.com/&Origin=https://lb00zdigital.streamprolive.com
+
 #EXTINF:-1 tvg-id="sensaciontv.do" tvg-name="Sensación TV Canal 76" tvg-logo="http://sensaciontvdigital.com/images/sensacion_tv_logo_2017_sm.png" group-title="🇩🇴 Dominicana",Sensación TV Canal 76
 https://ss5.domint.net:3002/stv_str/sensaciontv/chunklist_w564759008.m3u8|User-Agent=Mozilla/5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit/537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome/141.0.0.0%20Safari/537.36&Referer=https://ss5.domint.net:3002/&Origin=https://ss5.domint.net:3002
 
@@ -282,9 +285,6 @@ https://5bf8041cb3fed.streamlock.net/PuertoTV/PuertoTV/playlist.m3u8|User-Agent=
 #EXTINF:-1 tvg-id="fratatv.do" tvg-name="FRATA TV" tvg-logo="https://canalesdominicanos.live/template/images/radios/frata-tv.jpg" group-title="📍 Locales RD",FRATA TV
 https://cdn9.streamgato.us:3602/live/fratatvlive.m3u8|User-Agent=Mozilla/5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit/537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome/141.0.0.0%20Safari/537.36&Referer=https://cdn9.streamgato.us:3602/&Origin=https://cdn9.streamgato.us:3602
 
-#EXTINF:-1 tvg-id="redsocialcodi.do" tvg-name="Red Social Codi" tvg-logo="https://redsocialcodi.com/wp-content/uploads/2019/09/codir-1.jpg" group-title="📍 Locales RD",Red Social Codi
-https://video.misistemareseller.com/redsocial/redsocial/playlist.m3u8|User-Agent=Mozilla/5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit/537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome/141.0.0.0%20Safari/537.36&Referer=https://video.misistemareseller.com/&Origin=https://video.misistemareseller.com
-
 #EXTINF:-1 tvg-id="gitelevision.do" tvg-name="Gi Television" tvg-logo="https://pbs.twimg.com/profile_images/1166758516037705728/CH6P91Fv_400x400.png" group-title="📍 Locales RD",Gi Television
 https://canal.gitelevisionserver.com/live/DIEEFIh506fL8huspvl0f0c2PZF3/index.m3u8|User-Agent=Mozilla/5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit/537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome/141.0.0.0%20Safari/537.36
 
@@ -317,9 +317,6 @@ https://ss2.domint.net:3226/vttv_str/tropicotv/chunklist_w1832586441.m3u8|User-A
 
 #EXTINF:-1 tvg-id="tstelesiglo.do" tvg-name="Ts Telesiglo" tvg-logo="https://lh5.googleusercontent.com/p/AF1QipPY5Tm57fdw-vnKVt_tbV5AUQFeH2qpb2pNb8zt=w600-h321-p-k-no" group-title="📍 Locales RD",Ts Telesiglo
 https://vdo2.streamgato.us:3562/live/dantvlive.m3u8|User-Agent=Mozilla/5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit/537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome/141.0.0.0%20Safari/537.36&Referer=https://vdo2.streamgato.us:3562/&Origin=https://vdo2.streamgato.us:3562
-
-#EXTINF:-1 tvg-id="seotv86.do" tvg-name="SEO TV Canal 86" tvg-logo="https://i.imgur.com/aTcJ5p3.png" group-title="📍 Locales RD",SEO TV Canal 86
-https://seo.tv.bo/tv/SEO-TV-1.m3u8|User-Agent=Mozilla/5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit/537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome/141.0.0.0%20Safari/537.36&Referer=https://seo.tv.bo/&Origin=https://seo.tv.bo
 
 #EXTINF:-1 tvg-id="fv3tv55.do" tvg-name="FV3 TV Canal 55" tvg-logo="https://cdn.teleon.tv/logo/TV-Montana-Canal-10.jpg" group-title="📍 Locales RD",FV3 TV Canal 55
 https://ss3.domint.net:3102/v3_str/v3000/chunklist_w1076101714.m3u8|User-Agent=Mozilla/5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit/537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome/141.0.0.0%20Safari/537.36&Referer=https://ss3.domint.net:3102/&Origin=https://ss3.domint.net:3102
