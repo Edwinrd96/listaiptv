@@ -114,7 +114,7 @@ https://alba-do-antena7-antena7.stream.mediatiquestream.com/original.m3u8
 https://live.eu-north-1a.cf.dmcdn.net/sec2(3H7uSXstBuACTthI7wgNVZ2qqB-YifkTLUulJVN4KEZ_IjD4AqcKPCldFqu3VKYAwdwwRoRb2lVLUhceqZ_iOo0316hIXglPCGKPgv9agdHkbFRRfT6SFkS5HJSiOYa8)/dm/3/x7gy059/d/live-720.m3u8?startdate=2026-05-28T01%3A25%3A09%2B0000#cell=lcf-eu-north-1a
 
 #EXTINF:-1 tvg-id="microvision10.do" tvg-name="Microvisión Canal 10" tvg-logo="https://www.vivalivetv.com/public/files/shows/0/1/987-294x165-FFFFFF.jpg" group-title="🇩🇴 Dominicana",Microvisión Canal 10
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (SMART-TV; LINUX; Tizen 6.5) AppleWebKit/537.36 (KHTML, like Gecko) 85.0.4183.93/6.5 TV Safari/537.36
 #EXTVLCOPT:http-referrer=https://streaming.telecablecentral.com.do/
 #EXTVLCOPT:http-reconnect=true
 https://streaming.telecablecentral.com.do/live/MicroHD/playlist.m3u8
@@ -176,7 +176,7 @@ https://cnn.essastream.com:3387/live/xtratvlive.m3u8
 #EXTINF:-1 tvg-id="visiontv.do" tvg-name="Visión TV" tvg-logo="https://static.wixstatic.com/media/7acae1_792d6a3204f84355989fa200f2ad11b0~mv2.png/v1/crop/x_0,y_151,w_1280,h_392/fill/w_155,h_46,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/7acae1_792d6a3204f84355989fa200f2ad11b0~mv2.png" group-title="🇩🇴 Dominicana",Visión TV
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36
 #EXTVLCOPT:http-reconnect=true
-https://cloudvideo.servers10.com:8081/8016/index.m3u8
+https://videostream.chileservidores.com:8081/tome/index.m3u8
 
 #EXTINF:-1 tvg-id="canaldelsol.com" tvg-name="Canal del Sol 26" tvg-logo="https://canaldelsol.com/img/logo-canaldelsol.png" group-title="🇩🇴 Dominicana",Canal del Sol 26
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36
@@ -292,7 +292,7 @@ https://live20.bozztv.com/akamaissh101/ssh101/ctv8hd/chunks.m3u8
 https://rdn.essastream.com:3676/live/telenord10live.m3u8
 
 #EXTINF:-1 tvg-id="vallevision10.do" tvg-name="Vallevisión Canal 10" tvg-logo="https://1.bp.blogspot.com/-X678P46Tqfw/XxIzLdT-D5I/AAAAAAAAKOo/wgX_7GWVhxQSUj1bCJuV5-pTSO2hj53pQCLcBGAsYHQ/s1600/vallevision-canal-10.png" group-title="📍 Locales RD",Vallevisión Canal 10
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (SMART-TV; LINUX; Tizen 6.5) AppleWebKit/537.36 (KHTML, like Gecko) 85.0.4183.93/6.5 TV Safari/537.36
 #EXTVLCOPT:http-referrer=https://streaming.telecablecentral.com.do/
 #EXTVLCOPT:http-reconnect=true
 https://streaming.telecablecentral.com.do/Vallevision/ValleHD/playlist.m3u8
