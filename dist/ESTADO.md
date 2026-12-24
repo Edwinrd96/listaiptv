@@ -1,47 +1,47 @@
 # Estado de la lista
-Actualizado: 2026-12-24 10:14 UTC · 🟢 63 activos · 🔴 20 caídos · total 193
+Actualizado: 2026-12-24 18:42 UTC · 🟢 62 activos · 🔴 19 caídos · total 193
 
 | Canal | Grupo | Estado | Motivo | Último OK |
 |---|---|---|---|---|
-| La Voz de María | ✝️ Religión | 🟢 activo | ok | 2026-12-24T10:14:27 |
-| TeleVida | ✝️ Religión | 🟢 activo | ok | 2026-12-24T10:14:27 |
-| Cristo Visión RD | ✝️ Religión | 🟢 activo | ok | 2026-12-24T10:14:27 |
-| EWTN | ✝️ Religión | 🟢 activo | ok | 2026-12-24T10:14:27 |
-| RTVD Diocesana | ✝️ Religión | 🟢 activo | ok | 2026-12-24T10:14:27 |
-| María Visión | ✝️ Religión | 🟢 activo | ok | 2026-12-24T10:14:27 |
+| La Voz de María | ✝️ Religión | 🟢 activo | ok | 2026-12-24T18:42:18 |
+| TeleVida | ✝️ Religión | 🟢 activo | ok | 2026-12-24T18:42:18 |
+| Cristo Visión RD | ✝️ Religión | 🟢 activo | ok | 2026-12-24T18:42:18 |
+| EWTN | ✝️ Religión | 🟢 activo | ok | 2026-12-24T18:42:18 |
+| RTVD Diocesana | ✝️ Religión | 🟢 activo | ok | 2026-12-24T18:42:18 |
+| María Visión | ✝️ Religión | 🟢 activo | ok | 2026-12-24T18:42:18 |
 | TVCA El Salvador | ✝️ Religión | 🌎 no verificable desde GitHub | SSLError | 2026-11-08T22:00:12 |
-| Monte María | ✝️ Religión | 🟢 activo | ok | 2026-12-24T10:14:27 |
-| Tele VID HD | ✝️ Religión | 🟢 activo | ok | 2026-12-24T10:14:27 |
-| Orbe 21 | ✝️ Religión | 🟢 activo | ok | 2026-12-24T10:14:27 |
-| Cristo Visión (alterno) | ✝️ Religión | 🟢 activo | ok | 2026-12-24T10:14:27 |
-| María Visión (2) | ✝️ Religión | 🟢 activo | ok | 2026-12-24T10:14:27 |
-| TeleVida (2) | ✝️ Religión | 🟢 activo | ok | 2026-12-24T10:14:27 |
-| Cristo Visión (2) | ✝️ Religión | 🟢 activo | ok | 2026-12-24T10:14:27 |
-| Ahora TV Canal 35 | 🇩🇴 Dominicana | 🟢 activo | ok | 2026-12-24T10:14:27 |
+| Monte María | ✝️ Religión | 🟢 activo | ok | 2026-12-24T18:42:18 |
+| Tele VID HD | ✝️ Religión | 🟢 activo | ok | 2026-12-24T18:42:18 |
+| Orbe 21 | ✝️ Religión | 🟢 activo | ok | 2026-12-24T18:42:18 |
+| Cristo Visión (alterno) | ✝️ Religión | 🟢 activo | ok | 2026-12-24T18:42:18 |
+| María Visión (2) | ✝️ Religión | 🟢 activo | ok | 2026-12-24T18:42:18 |
+| TeleVida (2) | ✝️ Religión | 🟢 activo | ok | 2026-12-24T18:42:18 |
+| Cristo Visión (2) | ✝️ Religión | 🟢 activo | ok | 2026-12-24T18:42:18 |
+| Ahora TV Canal 35 | 🇩🇴 Dominicana | 🟢 activo | ok | 2026-12-24T18:42:18 |
 | RTVD Canal 4 | 🇩🇴 Dominicana | 🌎 no verificable desde GitHub | ConnectTimeout (presupuesto agotado) | - |
 | Telemicro Canal 5 | 🇩🇴 Dominicana | 🌎 no verificable desde GitHub | HTTP 503 | 2026-12-11T09:12:34 |
-| El Seis Canal 6 | 🇩🇴 Dominicana | 🟢 activo | ok | 2026-12-24T10:14:27 |
+| El Seis Canal 6 | 🇩🇴 Dominicana | 🟢 activo | ok | 2026-12-24T18:42:18 |
 | Antena 7 Canal 7 | 🇩🇴 Dominicana | 🌎 no verificable desde GitHub | ConnectionError | - |
 | Color Visión Canal 9 | 🇩🇴 Dominicana | 🌎 no verificable desde GitHub | HTTP 403 | 2026-10-04T16:50:57 |
-| Microvisión Canal 10 | 🇩🇴 Dominicana | 🟢 activo | ok | 2026-12-24T10:14:27 |
+| Microvisión Canal 10 | 🇩🇴 Dominicana | 🟢 activo | ok | 2026-12-24T18:42:18 |
 | Tele Antillas Canal 10 | 🇩🇴 Dominicana | 🌎 no verificable desde GitHub | HTTP 403 | - |
 | Telesistema Canal 11 | 🇩🇴 Dominicana | 🌎 no verificable desde GitHub | HTTP 403 | - |
 | Teleunión Canal 12 | 🇩🇴 Dominicana | 🌎 no verificable desde GitHub | ConnectionError | 2026-12-24T01:25:09 |
 | Telecentro Canal 13 | 🇩🇴 Dominicana | 🌎 no verificable desde GitHub | HTTP 403 | 2026-10-07T00:41:50 |
-| Digital 15 | 🇩🇴 Dominicana | 🟢 activo | ok | 2026-12-24T10:14:27 |
+| Digital 15 | 🇩🇴 Dominicana | 🟢 activo | ok | 2026-12-24T18:42:18 |
 | RTVD Canal 17 | 🇩🇴 Dominicana | 🌎 no verificable desde GitHub | ConnectTimeout (presupuesto agotado) | - |
-| Telever | 🇩🇴 Dominicana | 🟢 activo | ok | 2026-12-24T10:14:27 |
+| Telever | 🇩🇴 Dominicana | 🟢 activo | ok | 2026-12-24T18:42:18 |
 | Antena Canal 21 | 🇩🇴 Dominicana | 🌎 no verificable desde GitHub | ConnectionError | - |
 | XTRA TV | 🇩🇴 Dominicana | 🌎 no verificable desde GitHub | ConnectTimeout | - |
-| Visión TV | 🇩🇴 Dominicana | 🟢 activo | ok | 2026-12-24T10:14:27 |
-| Canal del Sol 26 | 🇩🇴 Dominicana | 🟢 activo | ok | 2026-12-24T10:14:27 |
+| Visión TV | 🇩🇴 Dominicana | 🟢 activo | ok | 2026-12-24T18:42:18 |
+| Canal del Sol 26 | 🇩🇴 Dominicana | 🟢 activo | ok | 2026-12-24T18:42:18 |
 | RNN Canal 27 | 🇩🇴 Dominicana | 🔴 caído | HTTP 404 | - |
-| CDN Canal 37 | 🇩🇴 Dominicana | 🌎 no verificable desde GitHub | ConnectionError | - |
+| CDN Canal 37 | 🇩🇴 Dominicana | 🌎 no verificable desde GitHub | ConnectionError (presupuesto agotado) | - |
 | CTN Canal 35 | 🇩🇴 Dominicana | 🔴 caído | HTTP 404 | - |
 | VTV Canal 32 | 🇩🇴 Dominicana | 🌎 no verificable desde GitHub | ConnectTimeout | 2026-12-21T22:36:17 |
 | Telecanal Canal 12 | 🇩🇴 Dominicana | 🌎 no verificable desde GitHub | ConnectTimeout | - |
 | Teleuniverso Canal 29 | 🇩🇴 Dominicana | 🌎 no verificable desde GitHub | ConnectTimeout | - |
-| Cinevisión Canal 19 | 🇩🇴 Dominicana | 🟢 activo | ok | 2026-12-24T10:14:27 |
+| Cinevisión Canal 19 | 🇩🇴 Dominicana | 🟢 activo | ok | 2026-12-24T18:42:18 |
 | Onda TV Canal 30 | 🇩🇴 Dominicana | 🌎 no verificable desde GitHub | ConnectionError | - |
 | Telemedio Canal 25 | 🇩🇴 Dominicana | 🌎 no verificable desde GitHub | ConnectionError | - |
 | TVO Canal 42 | 🇩🇴 Dominicana | 🔴 caído | HTTP 404 | - |
@@ -54,12 +54,12 @@ Actualizado: 2026-12-24 10:14 UTC · 🟢 63 activos · 🔴 20 caídos · total
 | ZTV Canal 85 | 🇩🇴 Dominicana | 🔴 caído | HTTP 404 | 2026-12-04T04:10:45 |
 | Sensación TV Canal 76 | 🇩🇴 Dominicana | 🌎 no verificable desde GitHub | ConnectionError | - |
 | Televiaducto Canal 3 | 📍 Locales RD | 🔴 caído | HTTP 404 | - |
-| Delta TV Canal 3 | 📍 Locales RD | 🟢 activo | ok | 2026-12-24T10:14:27 |
-| TV Plata Canal 3 | 📍 Locales RD | 🟠 falló 1/12 | HTTP 404 | 2026-12-24T01:25:09 |
+| Delta TV Canal 3 | 📍 Locales RD | 🟢 activo | ok | 2026-12-24T18:42:18 |
+| TV Plata Canal 3 | 📍 Locales RD | 🟢 activo | ok | 2026-12-24T18:42:18 |
 | Telenord Canal 8 | 📍 Locales RD | 🌎 no verificable desde GitHub | ConnectTimeout | - |
 | Constanza TV Canal 8 | 📍 Locales RD | 🌎 no verificable desde GitHub | SSLError | 2026-11-08T22:00:12 |
 | Telenord Canal 10 | 📍 Locales RD | 🌎 no verificable desde GitHub | ConnectTimeout | - |
-| Vallevisión Canal 10 | 📍 Locales RD | 🟢 activo | ok | 2026-12-24T10:14:27 |
+| Vallevisión Canal 10 | 📍 Locales RD | 🟢 activo | ok | 2026-12-24T18:42:18 |
 | Telenord Canal 12 | 📍 Locales RD | 🌎 no verificable desde GitHub | ConnectTimeout | - |
 | Real TV Canal 14 | 📍 Locales RD | 🔴 caído | HTTP 404 | - |
 | NuevaVisión Canal 14 | 📍 Locales RD | 🌎 no verificable desde GitHub | SSLError | - |
@@ -72,15 +72,15 @@ Actualizado: 2026-12-24 10:14 UTC · 🟢 63 activos · 🔴 20 caídos · total
 | Hermanas Mirabal Canal 33 | 📍 Locales RD | 🌎 no verificable desde GitHub | ConnectTimeout | - |
 | COCO TV Canal 34 | 📍 Locales RD | 🌎 no verificable desde GitHub | ConnectTimeout | - |
 | GH Television Canal 38 | 📍 Locales RD | 🌎 no verificable desde GitHub | ConnectTimeout | - |
-| Imagen Universal TV Canal 39 | 📍 Locales RD | 🟢 activo | ok | 2026-12-24T10:14:27 |
-| Romana TV Canal 43 | 📍 Locales RD | 🟢 activo | ok | 2026-12-24T10:14:27 |
+| Imagen Universal TV Canal 39 | 📍 Locales RD | 🟢 activo | ok | 2026-12-24T18:42:18 |
+| Romana TV Canal 43 | 📍 Locales RD | 🟢 activo | ok | 2026-12-24T18:42:18 |
 | GDMTV Canal 44 | 📍 Locales RD | 🌎 no verificable desde GitHub | ConnectionError | - |
-| Alcarrizo TV | 📍 Locales RD | 🟢 activo | ok | 2026-12-24T10:14:27 |
+| Alcarrizo TV | 📍 Locales RD | 🟠 falló 1/12 | HTTP 404 | 2026-12-24T10:14:27 |
 | Agenda 56 Canal 58 | 📍 Locales RD | 🌎 no verificable desde GitHub | ConnectTimeout | - |
-| Dijital 15 | 📍 Locales RD | 🟢 activo | ok | 2026-12-24T10:14:27 |
-| Vega TV | 📍 Locales RD | 🟢 activo | ok | 2026-12-24T10:14:27 |
-| TV Canal Sur | 📍 Locales RD | 🟢 activo | ok | 2026-12-24T10:14:27 |
-| Naranja TV | 📍 Locales RD | 🟢 activo | ok | 2026-12-24T10:14:27 |
+| Dijital 15 | 📍 Locales RD | 🟢 activo | ok | 2026-12-24T18:42:18 |
+| Vega TV | 📍 Locales RD | 🟢 activo | ok | 2026-12-24T18:42:18 |
+| TV Canal Sur | 📍 Locales RD | 🟢 activo | ok | 2026-12-24T18:42:18 |
+| Naranja TV | 📍 Locales RD | 🟢 activo | ok | 2026-12-24T18:42:18 |
 | MOCAVISION Canal 48 | 📍 Locales RD | 🔴 caído | HTTP 404 | - |
 | TNE Canal 58 | 📍 Locales RD | 🔴 caído | HTTP 404 | - |
 | Acento TV | 📍 Locales RD | 🌎 no verificable desde GitHub | ConnectionError | - |
@@ -88,90 +88,90 @@ Actualizado: 2026-12-24 10:14 UTC · 🟢 63 activos · 🔴 20 caídos · total
 | Bajo Techo TV | 📍 Locales RD | 🌎 no verificable desde GitHub | ConnectTimeout | - |
 | Crom TV | 📍 Locales RD | 🌎 no verificable desde GitHub | ConnectTimeout | - |
 | BellaVisión | 📍 Locales RD | 🌎 no verificable desde GitHub | ConnectTimeout | - |
-| AltantoTV | 📍 Locales RD | 🟢 activo | ok | 2026-12-24T10:14:27 |
-| Cibaeña TV | 📍 Locales RD | 🟢 activo | ok | 2026-12-24T10:14:27 |
-| Guaymate TV | 📍 Locales RD | 🟢 activo | ok | 2026-12-24T10:14:27 |
+| AltantoTV | 📍 Locales RD | 🟢 activo | ok | 2026-12-24T18:42:18 |
+| Cibaeña TV | 📍 Locales RD | 🟠 falló 1/12 | HTTP 404 | 2026-12-24T10:14:27 |
+| Guaymate TV | 📍 Locales RD | 🟢 activo | ok | 2026-12-24T18:42:18 |
 | San Isidro TV | 📍 Locales RD | 🌎 no verificable desde GitHub | ConnectTimeout | - |
-| Telecontacto | 📍 Locales RD | 🟢 activo | ok | 2026-12-24T10:14:27 |
-| Galaxia TV | 📍 Locales RD | 🟢 activo | ok | 2026-12-24T10:14:27 |
-| Eco Visión | 📍 Locales RD | 🟢 activo | ok | 2026-12-24T10:14:27 |
+| Telecontacto | 📍 Locales RD | 🟢 activo | ok | 2026-12-24T18:42:18 |
+| Galaxia TV | 📍 Locales RD | 🟢 activo | ok | 2026-12-24T18:42:18 |
+| Eco Visión | 📍 Locales RD | 🟢 activo | ok | 2026-12-24T18:42:18 |
 | Morro TV | 📍 Locales RD | 🌎 no verificable desde GitHub | ConnectionError | - |
 | TV Montaña Constanza | 📍 Locales RD | 🌎 no verificable desde GitHub | SSLError | - |
 | RDN | 📍 Locales RD | 🌎 no verificable desde GitHub | ConnectTimeout | - |
-| Puruwa TV | 📍 Locales RD | 🟢 activo | ok | 2026-12-24T10:14:27 |
-| Afortunadas TV | 📍 Locales RD | 🟢 activo | ok | 2026-12-24T10:14:27 |
+| Puruwa TV | 📍 Locales RD | 🟢 activo | ok | 2026-12-24T18:42:18 |
+| Afortunadas TV | 📍 Locales RD | 🟢 activo | ok | 2026-12-24T18:42:18 |
 | Colimdotv | 📍 Locales RD | 🌎 no verificable desde GitHub | ConnectTimeout | 2026-12-21T15:03:58 |
-| Cotubanamatv | 📍 Locales RD | 🟢 activo | ok | 2026-12-24T10:14:27 |
+| Cotubanamatv | 📍 Locales RD | 🟢 activo | ok | 2026-12-24T18:42:18 |
 | Cítrico TV | 📍 Locales RD | 🌎 no verificable desde GitHub | ConnectTimeout | - |
 | FMTV | 📍 Locales RD | 🔴 caído | HTTP 404 | 2026-12-19T14:58:11 |
 | Dimelo TV | 📍 Locales RD | 🔴 caído | HTTP 404 | - |
-| El Puerto TV | 📍 Locales RD | 🟢 activo | ok | 2026-12-24T10:14:27 |
+| El Puerto TV | 📍 Locales RD | 🟢 activo | ok | 2026-12-24T18:42:18 |
 | FRATA TV | 📍 Locales RD | 🌎 no verificable desde GitHub | ConnectTimeout | - |
 | Red Social Codi | 📍 Locales RD | 🔴 caído | HTTP 404 | - |
-| Gi Television | 📍 Locales RD | 🟢 activo | ok | 2026-12-24T10:14:27 |
+| Gi Television | 📍 Locales RD | 🟢 activo | ok | 2026-12-24T18:42:18 |
 | NEXXO TV | 📍 Locales RD | 🌎 no verificable desde GitHub | ConnectionError | - |
 | TV MAX | 📍 Locales RD | 🌎 no verificable desde GitHub | ConnectionError | - |
 | KIDS TV | 📍 Locales RD | 🌎 no verificable desde GitHub | ConnectionError | - |
-| Oromar TV | 📍 Locales RD | 🟢 activo | ok | 2026-12-24T10:14:27 |
+| Oromar TV | 📍 Locales RD | 🟢 activo | ok | 2026-12-24T18:42:18 |
 | Channels Global TV | 📍 Locales RD | 🌎 no verificable desde GitHub | ConnectionError | - |
-| Alegre TV | 📍 Locales RD | 🟢 activo | ok | 2026-12-24T10:14:27 |
+| Alegre TV | 📍 Locales RD | 🟢 activo | ok | 2026-12-24T18:42:18 |
 | Televisión del Este | 📍 Locales RD | 🌎 no verificable desde GitHub | ConnectTimeout | - |
-| Valle Nuevo | 📍 Locales RD | 🟢 activo | ok | 2026-12-24T10:14:27 |
+| Valle Nuevo | 📍 Locales RD | 🟢 activo | ok | 2026-12-24T18:42:18 |
 | La Voz del Trópico | 📍 Locales RD | 🌎 no verificable desde GitHub | ConnectionError | - |
 | Ts Telesiglo | 📍 Locales RD | 🌎 no verificable desde GitHub | ConnectTimeout | - |
 | SEO TV Canal 86 | 📍 Locales RD | 🔴 caído | HTTP 404 | - |
 | FV3 TV Canal 55 | 📍 Locales RD | 🌎 no verificable desde GitHub | ConnectionError | - |
-| Ready TV Canal 54 | 📍 Locales RD | 🟢 activo | ok | 2026-12-24T10:14:27 |
+| Ready TV Canal 54 | 📍 Locales RD | 🟢 activo | ok | 2026-12-24T18:42:18 |
 | Claro TV Dominicana Canal 60 | 📍 Locales RD | 🌎 no verificable desde GitHub | ConnectTimeout | - |
-| Fuego TV | 📍 Locales RD | 🟢 activo | ok | 2026-12-24T10:14:27 |
+| Fuego TV | 📍 Locales RD | 🟢 activo | ok | 2026-12-24T18:42:18 |
 | Telenovisa | 📍 Locales RD | 🔴 caído | HTTP 404 | - |
 | Somos Topo Point TV | 📍 Locales RD | 🌎 no verificable desde GitHub | ConnectTimeout | - |
-| VALE TV | 📍 Locales RD | 🟢 activo | ok | 2026-12-24T10:14:27 |
+| VALE TV | 📍 Locales RD | 🟢 activo | ok | 2026-12-24T18:42:18 |
 | Tastemade | 📍 Locales RD | 🌎 no verificable desde GitHub | ConnectionError | - |
 | CNN en Español | 🌐 Noticias Internacionales | 🌎 no verificable desde GitHub | ConnectionError | - |
-| DW Español | 🌐 Noticias Internacionales | 🟢 activo | ok | 2026-12-24T10:14:27 |
+| DW Español | 🌐 Noticias Internacionales | 🟢 activo | ok | 2026-12-24T18:42:18 |
 | France 24 Español | 🌐 Noticias Internacionales | 🌎 no verificable desde GitHub | HTTP 400 | - |
-| RT en Español | 🌐 Noticias Internacionales | 🟢 activo | ok | 2026-12-24T10:14:27 |
+| RT en Español | 🌐 Noticias Internacionales | 🟢 activo | ok | 2026-12-24T18:42:18 |
 | ZAZ Noticias | 📰 Noticias | 🌎 no verificable desde GitHub | HTTP 400 | - |
 | Oxígeno | 🎬 Documentales | 🔴 caído | HTTP 404 | - |
-| Love The Planet | 🎬 Documentales | 🟢 activo | ok | 2026-12-24T10:14:27 |
-| Love Wine | 🎬 Documentales | 🟢 activo | ok | 2026-12-24T10:14:27 |
+| Love The Planet | 🎬 Documentales | 🟢 activo | ok | 2026-12-24T18:42:18 |
+| Love Wine | 🎬 Documentales | 🟢 activo | ok | 2026-12-24T18:42:18 |
 | Toonz Niños | 👶 Infantil | 🌎 no verificable desde GitHub | ConnectionError | - |
 | Toon Goggles | 👶 Infantil | 🌎 no verificable desde GitHub | HTTP 400 | - |
 | Romance Channel | 🎭 Entretenimiento | 🌎 no verificable desde GitHub | ConnectionError | - |
-| Xtrema Acción | 🎭 Entretenimiento | 🟢 activo | ok | 2026-12-24T10:14:27 |
+| Xtrema Acción | 🎭 Entretenimiento | 🟢 activo | ok | 2026-12-24T18:42:18 |
 | Teleclásica | 🎭 Entretenimiento | 🌎 no verificable desde GitHub | ConnectionError | - |
-| AZTV | 🎭 Entretenimiento | 🟢 activo | ok | 2026-12-24T10:14:27 |
-| Platzi TV | 🎭 Entretenimiento | 🟢 activo | ok | 2026-12-24T10:14:27 |
+| AZTV | 🎭 Entretenimiento | 🟢 activo | ok | 2026-12-24T18:42:18 |
+| Platzi TV | 🎭 Entretenimiento | 🟢 activo | ok | 2026-12-24T18:42:18 |
 | HispanTV | 🌍 Internacional | 🌎 no verificable desde GitHub | ConnectionError | 2026-10-31T05:35:48 |
-| Ecuavisa | 🌍 Internacional | 🟢 activo | ok | 2026-12-24T10:14:27 |
-| Azteca | 🌍 Internacional | 🟢 activo | ok | 2026-12-24T10:14:27 |
+| Ecuavisa | 🌍 Internacional | 🟢 activo | ok | 2026-12-24T18:42:18 |
+| Azteca | 🌍 Internacional | 🟢 activo | ok | 2026-12-24T18:42:18 |
 | Boing España | 🌍 Internacional | 🌎 no verificable desde GitHub | HTTP 403 | - |
-| TV Hispanic | 🌍 Internacional | 🟢 activo | ok | 2026-12-24T10:14:27 |
-| canalonce | 🌍 Internacional | 🟢 activo | ok | 2026-12-24T10:14:27 |
+| TV Hispanic | 🌍 Internacional | 🟢 activo | ok | 2026-12-24T18:42:18 |
+| canalonce | 🌍 Internacional | 🟢 activo | ok | 2026-12-24T18:42:18 |
 | Estrella TV | 🇺🇸 USA Latino | 🌎 no verificable desde GitHub | HTTP 400 | - |
 | Antena 3 USA | 🇺🇸 USA Latino | 🔴 caído | HTTP 404 | - |
 | El Heraldo TV | 🇲🇽 México | 🔴 caído | HTTP 404 | - |
-| Imagen Televisión | 🇲🇽 México | 🟢 activo | ok | 2026-12-24T10:14:27 |
+| Imagen Televisión | 🇲🇽 México | 🟢 activo | ok | 2026-12-24T18:42:18 |
 | Foro TV | 🇲🇽 México | 🌎 no verificable desde GitHub | ConnectionError | - |
 | Azteca Noticias | 🇲🇽 México | 🌎 no verificable desde GitHub | ConnectionError | - |
 | Canal Las Estrellas | 🇲🇽 México | 🌎 no verificable desde GitHub | HTTP 400 | - |
 | Azteca Uno | 🇲🇽 México | 🌎 no verificable desde GitHub | HTTP 403 | - |
 | Azteca 7 | 🇲🇽 México | 🌎 no verificable desde GitHub | HTTP 403 | - |
 | Once TV México | 🇲🇽 México | 🌎 no verificable desde GitHub | ConnectionError | - |
-| TV Más | 🇲🇽 México | 🟢 activo | ok | 2026-12-24T10:14:27 |
+| TV Más | 🇲🇽 México | 🟢 activo | ok | 2026-12-24T18:42:18 |
 | TV Azteca | 🇲🇽 México | 🌎 no verificable desde GitHub | HTTP 502 | - |
 | Canal RCN | 🇨🇴 Colombia | 🌎 no verificable desde GitHub | ConnectionError | - |
 | Canal 1 Colombia | 🇨🇴 Colombia | 🌎 no verificable desde GitHub | ConnectionError | - |
 | NTN24 | 🇨🇴 Colombia | 🌎 no verificable desde GitHub | ConnectionError | - |
-| Caracol TV | 🇨🇴 Colombia | 🟢 activo | ok | 2026-12-24T10:14:27 |
+| Caracol TV | 🇨🇴 Colombia | 🟢 activo | ok | 2026-12-24T18:42:18 |
 | RCN Colombia | 🇨🇴 Colombia | 🌎 no verificable desde GitHub | ConnectionError | - |
 | Señal Colombia | 🇨🇴 Colombia | 🌎 no verificable desde GitHub | ConnectionError | - |
 | TeleSUR (2) | 🇨🇴 Colombia | 🌎 no verificable desde GitHub | HTTP 502 | - |
 | C5N | 🇦🇷 Argentina | 🌎 no verificable desde GitHub | ConnectionError | - |
 | TN Todo Noticias | 🇦🇷 Argentina | 🌎 no verificable desde GitHub | ConnectionError | - |
 | TV Pública Argentina | 🇦🇷 Argentina | 🌎 no verificable desde GitHub | SSLError | - |
-| El Trece Argentina | 🇦🇷 Argentina | 🟢 activo | ok | 2026-12-24T10:14:27 |
+| El Trece Argentina | 🇦🇷 Argentina | 🟢 activo | ok | 2026-12-24T18:42:18 |
 | Telefe Argentina | 🇦🇷 Argentina | 🌎 no verificable desde GitHub | ConnectionError | - |
 | Todo Noticias TN | 🇦🇷 Argentina | 🔴 caído | HTTP 404 | - |
 | C5N Argentina | 🇦🇷 Argentina | 🌎 no verificable desde GitHub | ConnectionError | - |
@@ -179,7 +179,7 @@ Actualizado: 2026-12-24 10:14 UTC · 🟢 63 activos · 🔴 20 caídos · total
 | RTVE 24h Noticias | 🇪🇸 España | 🌎 no verificable desde GitHub | ConnectionError | - |
 | TeleSur | 🇪🇸 España | 🌎 no verificable desde GitHub | ConnectionError | - |
 | RTVE La 1 (2) | 🇪🇸 España | 🌎 no verificable desde GitHub | segmento HTTP 403 | 2026-11-01T00:06:57 |
-| RTVE La 2 | 🇪🇸 España | 🟢 activo | ok | 2026-12-24T10:14:27 |
+| RTVE La 2 | 🇪🇸 España | 🟢 activo | ok | 2026-12-24T18:42:18 |
 | Antena 3 España | 🇪🇸 España | 🌎 no verificable desde GitHub | ConnectionError | - |
 | Cuatro España | 🇪🇸 España | 🌎 no verificable desde GitHub | HTTP 403 | - |
 | 24 Horas TVN | 🇨🇱 Chile | 🌎 no verificable desde GitHub | ConnectionError | - |
@@ -193,6 +193,6 @@ Actualizado: 2026-12-24 10:14 UTC · 🟢 63 activos · 🔴 20 caídos · total
 | Televen Venezuela | 🇻🇪 Venezuela | 🌎 no verificable desde GitHub | ConnectionError | - |
 | ATV Perú | 🇵🇪 Perú | 🌎 no verificable desde GitHub | ConnectionError | - |
 | América TV Perú | 🇵🇪 Perú | 🌎 no verificable desde GitHub | ConnectionError | - |
-| América TV Perú (2) | 🇵🇪 Perú | 🔴 caído | HTTP 404 | - |
+| América TV Perú (2) | 🇵🇪 Perú | 🌎 no verificable desde GitHub | ConnectTimeout | - |
 | Latina TV Perú | 🇵🇪 Perú | 🌎 no verificable desde GitHub | ConnectionError | - |
 | Teleamazonas | 🇪🇨 Ecuador | 🌎 no verificable desde GitHub | ConnectionError | - |

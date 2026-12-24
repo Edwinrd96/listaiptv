@@ -819,9 +819,8 @@ https://d24gnwkqxkyjln.cloudfront.net/out/v1/0e06e29a28df40318278e3c72e616ca0/in
 
 #EXTINF:-1 tvg-id="tvmas" tvg-name="TV Más" tvg-logo="https://www.tvmas.mx/wp-content/themes/TVMASv2/images/logoTVMASblanco.png" group-title="🇲🇽 México",TV Más
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://www.tvmas.mx/
 #EXTVLCOPT:http-reconnect=true
-https://5ca9af4645e15.streamlock.net/rtv/videortv/playlist.m3u8
+https://live-evg11.tv360.bitel.com.pe/bitel/mastvSRT/playlist.m3u8
 
 #EXTINF:-1 tvg-id="tvazteca" tvg-name="TV Azteca" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/e/e7/Azteca_Uno_2018.svg" group-title="🇲🇽 México",TV Azteca
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36
@@ -1007,6 +1006,12 @@ https://d2g5f8rwyh2ttf.cloudfront.net/out/v1/5f7cd35e8bb74a13ad4daa6e5cfc7f01/in
 #EXTVLCOPT:http-referrer=https://d1vg3jpr1ggkx5.cloudfront.net/
 #EXTVLCOPT:http-reconnect=true
 https://d1vg3jpr1ggkx5.cloudfront.net/i/AMERICATV_720@632661/index_1_av-p.m3u8
+
+#EXTINF:-1 tvg-id="americatv.com.pe" tvg-name="América TV Perú (2)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/71/Am%C3%A9rica_Televisi%C3%B3n_2019.svg/200px-Am%C3%A9rica_Televisi%C3%B3n_2019.svg.png" group-title="🇵🇪 Perú",América TV Perú (2)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://www.americatv.com.pe/envivo
+#EXTVLCOPT:http-reconnect=true
+https://jireh-2-hls-video-us-isp.dps.live/hls-video/americatv/americatv.smil/americatv/livestream1/chunks.m3u8
 
 #EXTINF:-1 tvg-id="latina.pe" tvg-name="Latina TV Perú" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f4/Latina_TV_%28Peru%29_Logo_2022.svg/200px-Latina_TV_%28Peru%29_Logo_2022.svg.png" group-title="🇵🇪 Perú",Latina TV Perú
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36

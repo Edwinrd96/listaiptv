@@ -56,6 +56,3 @@ https://live-01-01-tn.vodgc.net/TN24/index.m3u8|User-Agent=Mozilla/5.0%20%28Wind
 
 #EXTINF:-1 tvg-id="T13.cl" tvg-name="T13 Chile" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/d/dd/T13_Logo_2020.png/1200px-T13_Logo_2020.png" group-title="🇨🇱 Chile",T13 Chile
 https://mdstrm.com/live-stream-playlist/5f3e3a0095d0d90e0c5c54b8.m3u8|User-Agent=Mozilla/5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit/537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome/141.0.0.0%20Safari/537.36&Referer=https://mdstrm.com/&Origin=https://mdstrm.com
-
-#EXTINF:-1 tvg-id="americatv.com.pe" tvg-name="América TV Perú (2)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/71/Am%C3%A9rica_Televisi%C3%B3n_2019.svg/200px-Am%C3%A9rica_Televisi%C3%B3n_2019.svg.png" group-title="🇵🇪 Perú",América TV Perú (2)
-https://jireh-2-hls-video-us-isp.dps.live/hls-video/americatv/americatv.smil/americatv/livestream1/chunks.m3u8|User-Agent=Mozilla/5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit/537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome/141.0.0.0%20Safari/537.36&Referer=https://www.americatv.com.pe/envivo&Origin=https://www.americatv.com.pe
