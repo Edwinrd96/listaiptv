@@ -1,5 +1,6 @@
 # Cambios automáticos (URLs reparadas, canales agregados)
 
+- 2027-01-02 13:37 UTC · 🔧 Valle Nuevo: https://stmv6.voxtvhd.com.br/vallenuevotv/vallenuevotv/ → https://vtm2.msinteractiva.com/vallenuevotv2/vallenuevo (de https://iptv-org.github.io/iptv/countries/do.m3u)
 - 2026-12-14 00:51 UTC · 🔧 Caracol TV: https://wifispeed.trapemn.tv:1936/comunales/caracola-tv → http://38.211.118.56:50002/play/a0gq/index.m3u8 (de https://iptv-org.github.io/iptv/countries/co.m3u)
 - 2026-12-08 10:53 UTC · 🔧 Afortunadas TV: https://cloudvideo.servers10.com:8081/8108/tracks-v1a1/ → https://cloudvideo.servers10.com:8081/8108/index.m3u8 (de https://iptv-org.github.io/iptv/countries/es.m3u)
 - 2026-11-21 10:57 UTC · 🔧 Dijital 15: http://190.122.104.210:5080/LiveApp/streams/Di15.m3u8 → https://live2.telemicro.com.do/live/digital15cast_1080p (de https://iptv-org.github.io/iptv/countries/do.m3u)
